@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessoria do Brás - Sucesso para Sacoleiras!</title>
+    <style>
+        :root {
+            --amarelo-destaque: #ffcc00;
+            --vermelho-oferta: #e60000;
+            --verde-whatsapp: #25d366;
+            --preto-fundo: #222;
+            --cinza-claro: #eee;
+        }
+
+        body {
+            font-family: 'Arial Black', Gadget, sans-serif;
+            margin: 0;
+            background-color: var(--cinza-claro);
+            color: var(--preto-fundo);
+        }
+
+        /* Banner Superior Pop */
+        .topo-alerta {
+            background: var(--vermelho-oferta);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-bottom: 5px solid var(--amarelo-destaque);
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+
+        /* Seção Principal (Hero) */
+        .hero {
+            background: white;
+            display: flex;
+            align-items: center;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.8rem;
+            color: var(--vermelho-oferta);
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            line-height: 0.9;
+        }
+
+        .hero-text h2 {
+            background: var(--amarelo-destaque);
+            display: inline-block;
+            padding: 8px 18px;
+            font-size: 1.4rem;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+
+        .hero-img {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .hero-img img {
+            width: 100%;
+            max-width: 380px;
+            border-radius: 10px;
+            border: 6px solid var(--amarelo-destaque);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* Botão WhatsApp Gigante */
+        .btn-whatsapp-gigante {
+            display: block;
+            background: var(--verde-whatsapp);
+            color: white;
+            padding: 22px;
+            text-align: center;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 1.7rem;
+            font-weight: bold;
+            margin: 25px 0;
+            box-shadow: 0 7px 0 #128c7e;
+            transition: 0.1s;
+            text-transform: uppercase;
+        }
+
+        .btn-whatsapp-gigante:active {
+            transform: translateY(4px);
+            box-shadow: 0 3px 0 #128c7e;
+        }
+
+        /* Seção Logística */
+        .logistica-box {
+            background: #fff;
+            border: 4px dashed var(--vermelho-oferta);
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .logistica-box h3 {
+            color: var(--vermelho-oferta);
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+        }
+
+        /* Vitrine com SUAS fotos */
+        .vitrine-novidades {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .card-produto {
+            background: white;
+            border: 3px solid var(--amarelo-destaque);
+            border-radius: 12px;
+            overflow: hidden;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card-produto:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .card-produto img {
+            width: 100%;
+            height: 380px; /* Altura fixa para manter o padrão */
+            object-fit: cover; /* Ajusta a imagem sem distorcer */
+        }
+
+        .card-info {
+            padding: 18px;
+            background: var(--preto-fundo);
+            color: white;
+            text-transform: uppercase;
+            font-size: 1.1rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background: var(--preto-fundo);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            margin-top: 60px;
+            border-top: 5px solid var(--amarelo-destaque);
+        }
+
+        footer p { margin: 8px 0; }
+
+        @media (max-width: 768px) {
+            .hero-text h1 { font-size: 2.1rem; }
+            .btn-whatsapp-gigante { font-size: 1.3rem; }
+            .card-produto img { height: 300px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="topo-alerta">📢 ATENÇÃO SACOLEIRA! NOVIDADES TODA SEMANA NA MADRUGADA! 📢</div>
+
+    <div class="container">
+        
+        <section class="hero">
+            <div class="hero-text">
+                <h1>ASSESSORIA<br>DO BRÁS</h1>
+                <h2>PREÇO BAIXO E GIRO RÁPIDO!</h2>
+                <p>Eu escolho a modinha que as suas clientes amam!</p>
+                <a href="[https://wa.me/5511975258256](https://wa.me/5511975258256)" class="btn-whatsapp-gigante">ME CHAMA NO WHATSAPP!</a>
+            </div>
+            <div class="hero-img">
+                <img src="modelo.jpg" alt="Sua Assessora no Brás">
+            </div>
+        </section>
+
+        <section class="logistica-box">
+            <h3>🚛 COMPRA E ENVIO GARANTIDO!</h3>
+            <p>Vou pessoalmente nos melhores boxes. Confiro qualidade e despacho para você!</p>
+            <p><strong>Ônibus de Excursão | Correios | Entrega Presencial em SP</strong></p>
+        </section>
+
+        <h2 style="text-align: center; margin-top: 55px; color: var(--vermelho-oferta); text-transform: uppercase; font-size: 2rem;">O QUE ESTÁ BOMBANDO NA FEIRINHA:</h2>
+        
+        <div class="vitrine-novidades">
+            
+            <div class="card-produto">
+                <img src="foto1.webp" alt="Novidades Moda Feminina Brás">
+                <div class="card-info">MODA FEMININA (Novidades)</div>
+            </div>
+
+            <div class="card-produto">
+                <img src="foto2.webp" alt="Novidades Moda Masculina Brás">
+                <div class="card-info">MODA MASCULINA (Novidades)</div>
+            </div>
+
+            <div class="card-produto">
+                <img src="foto3.webp" alt="Novidades Moda Infantil Brás">
+                <div class="card-info">MODA INFANTIL (Novidades)</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p><strong>ATENDIMENTO: SÃO PAULO - SP</strong></p>
+        <p>WhatsApp: (11) 97525-8256</p>
+        <p>© 2026 - Assessoria de Vendas Brás Oficial - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        console.log("Site carregado com as suas fotos!");
+    </script>
+</body>
+</html>
